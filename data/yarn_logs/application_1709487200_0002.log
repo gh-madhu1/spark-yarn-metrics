@@ -1,0 +1,138 @@
+2024-03-03 17:38:20,000 INFO  [RMAppImpl] - Storing application with id application_1709487200_0002
+2024-03-03 17:38:20,010 INFO  [RMAppImpl] - Application application_1709487200_0002 (ML_Feature_Engineering) submitted by user spark
+2024-03-03 17:38:20,050 INFO  [RMAppImpl] - application_state: NEW -> SUBMITTED for application_1709487200_0002
+2024-03-03 17:38:20,200 INFO  [RMAppImpl] - application_state: SUBMITTED -> ACCEPTED for application_1709487200_0002
+2024-03-03 17:38:20,300 INFO  [CapacityScheduler] - Application application_1709487200_0002 moved to queue: default, user: spark
+2024-03-03 17:38:20,500 INFO  [RMAppAttemptImpl] - AM container allocated for application_1709487200_0002: container_AM memory=4096MB vcores=4
+2024-03-03 17:38:20,800 INFO  [RMAppImpl] - application_state: ACCEPTED -> RUNNING for application_1709487200_0002
+2024-03-03 17:38:57,962 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000001_01 on node node-2.cluster.local memory=3687MB vcores=2 queue=default priority=0
+2024-03-03 17:39:35,924 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000002_01 on node node-3.cluster.local memory=6131MB vcores=2 queue=default priority=0
+2024-03-03 17:40:13,887 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000003_01 on node node-4.cluster.local memory=4947MB vcores=2 queue=default priority=0
+2024-03-03 17:40:51,849 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000004_01 on node node-5.cluster.local memory=3612MB vcores=4 queue=default priority=0
+2024-03-03 17:41:29,811 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000005_01 on node node-6.cluster.local memory=5628MB vcores=2 queue=default priority=0
+2024-03-03 17:42:07,774 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000006_01 on node node-7.cluster.local memory=4850MB vcores=4 queue=default priority=0
+2024-03-03 17:42:45,736 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000007_01 on node node-8.cluster.local memory=4193MB vcores=4 queue=default priority=0
+2024-03-03 17:43:23,698 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000008_01 on node node-1.cluster.local memory=4546MB vcores=4 queue=default priority=0
+2024-03-03 17:44:01,661 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000009_01 on node node-2.cluster.local memory=5870MB vcores=4 queue=default priority=0
+2024-03-03 17:44:39,623 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000010_01 on node node-3.cluster.local memory=3924MB vcores=4 queue=default priority=0
+2024-03-03 17:45:17,585 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000011_01 on node node-4.cluster.local memory=5262MB vcores=2 queue=default priority=0
+2024-03-03 17:45:55,548 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000012_01 on node node-5.cluster.local memory=4252MB vcores=4 queue=default priority=0
+2024-03-03 17:46:33,510 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000013_01 on node node-6.cluster.local memory=3999MB vcores=2 queue=default priority=0
+2024-03-03 17:47:11,473 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000014_01 on node node-7.cluster.local memory=5463MB vcores=2 queue=default priority=0
+2024-03-03 17:47:49,435 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000015_01 on node node-8.cluster.local memory=5198MB vcores=4 queue=default priority=0
+2024-03-03 17:48:27,397 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000016_01 on node node-1.cluster.local memory=3599MB vcores=4 queue=default priority=0
+2024-03-03 17:49:05,360 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000017_01 on node node-2.cluster.local memory=5297MB vcores=4 queue=default priority=0
+2024-03-03 17:49:43,322 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000018_01 on node node-3.cluster.local memory=5022MB vcores=4 queue=default priority=0
+2024-03-03 17:50:21,284 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000019_01 on node node-4.cluster.local memory=4209MB vcores=2 queue=default priority=0
+2024-03-03 17:50:59,247 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000020_01 on node node-5.cluster.local memory=4714MB vcores=2 queue=default priority=0
+2024-03-03 17:51:37,209 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000021_01 on node node-6.cluster.local memory=6129MB vcores=4 queue=default priority=0
+2024-03-03 17:52:15,171 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000022_01 on node node-7.cluster.local memory=5258MB vcores=4 queue=default priority=0
+2024-03-03 17:52:53,134 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000023_01 on node node-8.cluster.local memory=5675MB vcores=4 queue=default priority=0
+2024-03-03 17:53:31,096 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000024_01 on node node-1.cluster.local memory=6138MB vcores=4 queue=default priority=0
+2024-03-03 17:54:09,059 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000025_01 on node node-2.cluster.local memory=5522MB vcores=4 queue=default priority=0
+2024-03-03 17:54:47,021 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000026_01 on node node-3.cluster.local memory=3913MB vcores=2 queue=default priority=0
+2024-03-03 17:55:24,983 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000027_01 on node node-4.cluster.local memory=5952MB vcores=2 queue=default priority=0
+2024-03-03 17:56:02,946 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000028_01 on node node-5.cluster.local memory=4434MB vcores=4 queue=default priority=0
+2024-03-03 17:56:40,908 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000029_01 on node node-6.cluster.local memory=3645MB vcores=2 queue=default priority=0
+2024-03-03 17:57:18,870 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000030_01 on node node-7.cluster.local memory=5274MB vcores=2 queue=default priority=0
+2024-03-03 17:57:56,833 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000031_01 on node node-8.cluster.local memory=5674MB vcores=4 queue=default priority=0
+2024-03-03 17:58:34,795 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000032_01 on node node-1.cluster.local memory=5634MB vcores=4 queue=default priority=0
+2024-03-03 17:59:12,757 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000033_01 on node node-2.cluster.local memory=4818MB vcores=2 queue=default priority=0
+2024-03-03 17:59:50,720 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000034_01 on node node-3.cluster.local memory=4098MB vcores=2 queue=default priority=0
+2024-03-03 18:00:28,682 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000035_01 on node node-4.cluster.local memory=4866MB vcores=4 queue=default priority=0
+2024-03-03 18:01:06,645 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000036_01 on node node-5.cluster.local memory=4442MB vcores=4 queue=default priority=0
+2024-03-03 18:01:44,607 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000037_01 on node node-6.cluster.local memory=3803MB vcores=4 queue=default priority=0
+2024-03-03 18:02:22,569 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000038_01 on node node-7.cluster.local memory=5301MB vcores=4 queue=default priority=0
+2024-03-03 18:03:00,532 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000039_01 on node node-8.cluster.local memory=5827MB vcores=2 queue=default priority=0
+2024-03-03 18:03:38,494 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000040_01 on node node-1.cluster.local memory=4036MB vcores=2 queue=default priority=0
+2024-03-03 18:04:16,456 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000041_01 on node node-2.cluster.local memory=3939MB vcores=4 queue=default priority=0
+2024-03-03 18:04:54,419 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000042_01 on node node-3.cluster.local memory=5356MB vcores=4 queue=default priority=0
+2024-03-03 18:05:32,381 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000043_01 on node node-4.cluster.local memory=6060MB vcores=4 queue=default priority=0
+2024-03-03 18:06:10,343 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000044_01 on node node-5.cluster.local memory=4254MB vcores=4 queue=default priority=0
+2024-03-03 18:06:48,306 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000045_01 on node node-6.cluster.local memory=4635MB vcores=2 queue=default priority=0
+2024-03-03 18:07:26,268 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000046_01 on node node-7.cluster.local memory=3654MB vcores=4 queue=default priority=0
+2024-03-03 18:08:04,231 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000047_01 on node node-8.cluster.local memory=4716MB vcores=4 queue=default priority=0
+2024-03-03 18:08:42,193 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000048_01 on node node-1.cluster.local memory=3944MB vcores=2 queue=default priority=0
+2024-03-03 18:09:20,155 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000049_01 on node node-2.cluster.local memory=3998MB vcores=4 queue=default priority=0
+2024-03-03 18:09:58,118 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000050_01 on node node-3.cluster.local memory=4385MB vcores=2 queue=default priority=0
+2024-03-03 18:10:36,080 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000051_01 on node node-4.cluster.local memory=5759MB vcores=2 queue=default priority=0
+2024-03-03 18:11:14,042 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000052_01 on node node-5.cluster.local memory=5482MB vcores=2 queue=default priority=0
+2024-03-03 18:11:52,005 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000053_01 on node node-6.cluster.local memory=3594MB vcores=4 queue=default priority=0
+2024-03-03 18:12:29,967 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000054_01 on node node-7.cluster.local memory=4540MB vcores=4 queue=default priority=0
+2024-03-03 18:13:07,929 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000055_01 on node node-8.cluster.local memory=4507MB vcores=4 queue=default priority=0
+2024-03-03 18:13:45,892 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000056_01 on node node-1.cluster.local memory=5987MB vcores=4 queue=default priority=0
+2024-03-03 18:14:23,854 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000057_01 on node node-2.cluster.local memory=5633MB vcores=2 queue=default priority=0
+2024-03-03 18:15:01,817 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000058_01 on node node-3.cluster.local memory=3849MB vcores=4 queue=default priority=0
+2024-03-03 18:15:39,779 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000059_01 on node node-4.cluster.local memory=5987MB vcores=4 queue=default priority=0
+2024-03-03 18:16:17,741 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000060_01 on node node-5.cluster.local memory=5782MB vcores=2 queue=default priority=0
+2024-03-03 18:16:55,704 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000061_01 on node node-6.cluster.local memory=5243MB vcores=4 queue=default priority=0
+2024-03-03 18:17:33,666 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000062_01 on node node-7.cluster.local memory=4647MB vcores=2 queue=default priority=0
+2024-03-03 18:18:11,628 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000063_01 on node node-8.cluster.local memory=5006MB vcores=2 queue=default priority=0
+2024-03-03 18:18:49,591 INFO  [CapacityScheduler] - Allocated container: container_application_1709487200_0002_000064_01 on node node-1.cluster.local memory=3996MB vcores=2 queue=default priority=0
+2024-03-03 17:58:34,795 WARN  [TaskSetManager] - Speculative task 0 in stage 0 is running slowly (median task duration 3s, this task has been running 38s)
+2024-03-03 18:23:53,300 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000001_01
+2024-03-03 18:23:53,310 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000002_01
+2024-03-03 18:23:53,320 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000003_01
+2024-03-03 18:23:53,330 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000004_01
+2024-03-03 18:23:53,340 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000005_01
+2024-03-03 18:23:53,350 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000006_01
+2024-03-03 18:23:53,360 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000007_01
+2024-03-03 18:23:53,370 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000008_01
+2024-03-03 18:23:53,380 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000009_01
+2024-03-03 18:23:53,390 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000010_01
+2024-03-03 18:23:53,400 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000011_01
+2024-03-03 18:23:53,410 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000012_01
+2024-03-03 18:23:53,420 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000013_01
+2024-03-03 18:23:53,430 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000014_01
+2024-03-03 18:23:53,440 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000015_01
+2024-03-03 18:23:53,450 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000016_01
+2024-03-03 18:23:53,460 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000017_01
+2024-03-03 18:23:53,470 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000018_01
+2024-03-03 18:23:53,480 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000019_01
+2024-03-03 18:23:53,490 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000020_01
+2024-03-03 18:23:53,500 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000021_01
+2024-03-03 18:23:53,510 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000022_01
+2024-03-03 18:23:53,520 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000023_01
+2024-03-03 18:23:53,530 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000024_01
+2024-03-03 18:23:53,540 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000025_01
+2024-03-03 18:23:53,550 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000026_01
+2024-03-03 18:23:53,560 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000027_01
+2024-03-03 18:23:53,570 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000028_01
+2024-03-03 18:23:53,580 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000029_01
+2024-03-03 18:23:53,590 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000030_01
+2024-03-03 18:23:53,600 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000031_01
+2024-03-03 18:23:53,610 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000032_01
+2024-03-03 18:23:53,620 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000033_01
+2024-03-03 18:23:53,630 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000034_01
+2024-03-03 18:23:53,640 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000035_01
+2024-03-03 18:23:53,650 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000036_01
+2024-03-03 18:23:53,660 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000037_01
+2024-03-03 18:23:53,670 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000038_01
+2024-03-03 18:23:53,680 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000039_01
+2024-03-03 18:23:53,690 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000040_01
+2024-03-03 18:23:53,700 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000041_01
+2024-03-03 18:23:53,710 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000042_01
+2024-03-03 18:23:53,720 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000043_01
+2024-03-03 18:23:53,730 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000044_01
+2024-03-03 18:23:53,740 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000045_01
+2024-03-03 18:23:53,750 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000046_01
+2024-03-03 18:23:53,760 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000047_01
+2024-03-03 18:23:53,770 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000048_01
+2024-03-03 18:23:53,780 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000049_01
+2024-03-03 18:23:53,790 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000050_01
+2024-03-03 18:23:53,800 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000051_01
+2024-03-03 18:23:53,810 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000052_01
+2024-03-03 18:23:53,820 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000053_01
+2024-03-03 18:23:53,830 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000054_01
+2024-03-03 18:23:53,840 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000055_01
+2024-03-03 18:23:53,850 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000056_01
+2024-03-03 18:23:53,860 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000057_01
+2024-03-03 18:23:53,870 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000058_01
+2024-03-03 18:23:53,880 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000059_01
+2024-03-03 18:23:53,890 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000060_01
+2024-03-03 18:23:53,900 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000061_01
+2024-03-03 18:23:53,910 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000062_01
+2024-03-03 18:23:53,920 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000063_01
+2024-03-03 18:23:53,930 INFO  [CapacityScheduler] - Released container: container_application_1709487200_0002_000064_01
+2024-03-03 18:28:56,989 INFO  [RMAppImpl] - Application application_1709487200_0002 completed successfully. aggregate-resource-allocation: 777469 MB-seconds, 777469 vcore-seconds
+2024-03-03 18:28:57,089 INFO  [RMAppImpl] - application_state: RUNNING -> FINISHED for application_1709487200_0002
